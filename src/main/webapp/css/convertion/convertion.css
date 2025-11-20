@@ -1,0 +1,66 @@
+/* convertion.css – nút upload + table + progress */
+.content-title {
+    font-size: 42px;
+    font-weight: 600;
+    color: #333;
+}
+
+.content-subtitle {
+    font-size: 20px;
+    color: #666;
+    margin: 15px 0 40px;
+}
+
+.btn-upload {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 260px;
+    height: 70px;
+    background: linear-gradient(90deg, #fa4f0b, #f27b44);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(250,79,11,0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-upload:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px rgba(250,79,11,0.5);
+}
+
+.btn-upload::after {
+    content: "";
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: rgba(255,255,255,0.3);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    animation: ripple 1.8s infinite;
+}
+
+@keyframes ripple {
+    to {
+        transform: translate(-50%, -50%) scale(2.5);
+        opacity: 0;
+    }
+}
+
+/* Table – giữ nguyên của mày, đã đẹp */
+.styled-table { /* giữ nguyên */ }
+.text-center { text-align: center !important; }
+.table-container { max-height: 80vh; overflow: auto; margin: 30px auto; }
+.btn-back {
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border-radius: 8px;
+    display: inline-block;
+    margin-bottom: 20px;
+}

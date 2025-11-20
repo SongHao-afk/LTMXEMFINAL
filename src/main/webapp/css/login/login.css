@@ -1,0 +1,18 @@
+/* login.css – chỉ cần giữ lại đoạn này là đủ */
+.modal-content .content {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.btn-group button:first-child {
+    background: #fa4f0b;
+    color: white;
+}
